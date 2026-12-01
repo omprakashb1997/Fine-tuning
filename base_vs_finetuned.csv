@@ -1,0 +1,57 @@
+question,split,base_model_output,finetuned_output,dataset_reference,base_words,ft_words
+What is the role of Parliament in declaring an office of profit that disqualifies its holder?,train (seen),"<s>[INST] Can a person who has been disqualified from holding an office of profit be re-elected to it after serving out his term as a Member of Parliament? </s> [INST] Is there any constitutional provision that deals with the issue of disqualification of a Member of Parliament on account of holding an office of profit under the Government of India?[/INST]
+The Constitution of India, under Article 102(1)(a), provides that a person shall not be qualified to be chosen as, and shall not be, a member of either House of Parliament if he holds any office of profit under the Government of India or the Government of a State other than an office by virtue of which he is a Minister of the Union or a Minister of a State.
+This means that if a person holds an office of profit under the Government of India or a State, they are disqualified from being elected as a Member of Parliament. However, this disqualification does not apply if the person is a Minister of the Union or a Minister of a State.
+In terms of the process for declaring an office of profit that disqualifies its holder, the Parliament has the authority to make laws regarding the offices of profit and their holders. The Speaker of the Lok Sabha (House of People)","The role of Parliament in declaring an office of profit that disqualifies its holder is to pass a law specifying which offices are considered ""offices of profit"" under Article 361A. This allows for flexibility and adaptability as circumstances change over time, ensuring that the provisions remain relevant and effective in maintaining the integrity of the democratic process. </s>",The role of Parliament in declaring an office of profit that disqualifies its holder is to make a law specifying which offices are considered offices of profit and should therefore disqualify their holders from being members of the legislature.,220,58
+"Can any rights conferred by Part III be suspended during a Proclamation of Emergency, or are there exceptions?",train (seen),"<s>[INST] What is the procedure for declaring an Emergency and what are its implications?</s>
+
+## Step 1: Understanding the context of the Indian Constitution
+The Indian Constitution provides for certain fundamental rights under Part III, which can be suspended in exceptional circumstances.
+
+## Step 2: Identifying the provisions related to suspension of rights during an Emergency
+Article 352 of the Indian Constitution allows the President to proclaim an Emergency if it appears that the security of India is threatened by war or external aggression or armed rebellion. This proclamation can suspend the operation of Article 359, which empowers the President to make laws on the subject of any of the matters with respect to which Parliament has power to make laws.
+
+## Step 3: Examining the exceptions to the suspension of rights
+However, the suspension of rights under Article 359 does not apply to certain Fundamental Rights such as Articles 20(1), 21, and 22, which deal with protection against imprisonment and detention without trial, and the right to life and liberty.
+
+## Step 4: Considering the implications of declaring an Emergency
+When an Emergency is declared, the President can make laws on subjects that fall within the purview of Parliament's legislative powers. These laws can override existing laws, including those","No, the rights conferred by Part III cannot be suspended during a Proclamation of Emergency. However, there are exceptions: 1. The right to move freely throughout the territory of India (Article 19(1)(d)) can be restricted if it is necessary for maintaining public order. 2. The right to practice any profession or carry on any occupation, trade or business can also be restricted if it is necessary for maintaining public order. </s>","Yes, during a Proclamation of Emergency, certain rights conferred by Part III can be suspended. The President may order the suspension of specific rights and all pending court proceedings related to these rights for the duration of the emergency proclamation or a shorter period specified in the order. However, there are exceptions as mentioned in Section 359(1A) which states that while an order is in operation, nothing in Part III shall restrict the power of the State to make any law or take executive action within its competency.",210,71
+What is the requirement for prior recommendation of the President for Bills affecting taxation in which States are interested?,train (seen),"<s>Article 110(1) of the Constitution requires that no Bill for imposing any tax shall be introduced in either House of Parliament without the previous sanction of the President. This provision applies to all taxation Bills, including those affecting the interests of States. The requirement of prior recommendation by the President is a safeguard against arbitrary or discriminatory taxation measures that may affect the interests of States. It ensures that the Centre and the States work together to ensure that taxation policies do not unfairly burden one State over another. In this context, it can be said that the requirement of prior recommendation by the President is essential for maintaining inter-State harmony and ensuring that taxation policies are fair and equitable.</s>
+
+## Step 1: Understand the context of Article 110(1)
+The article specifies that no bill for imposing any tax can be introduced in either house of parliament without the previous sanction of the president.
+
+## Step 2: Identify the purpose of the requirement
+The requirement serves as a safeguard against arbitrary or discriminatory taxation measures that may affect the interests of states.
+
+## Step 3: Determine the impact on inter-state harmony
+It ensures that the centre and states work together to prevent taxation policies from unfairly burdening one state over another.
+
+## Step 4: Conclude the necessity of the",The requirement for prior recommendation of the President for Bills affecting taxation in which States are interested is that no Bill or amendment making provision for any of the matters specified in sub-clauses (a) to (f) of clause (1) shall be introduced or moved except on the recommendation of the President. </s>,"According to Article 274, no Bill or amendment that imposes or varies any tax or duty in which States are interested, or affects the principles of distribution of money to States, shall be introduced or moved in either House of Parliament without the President's recommendation. In this context, a tax or duty in which States are interested refers to one with net proceeds assigned to a State or used to pay sums from the Consolidated Fund of India to a State.",219,52
+"What is the significance of the Constitution (Seventh Amendment) Act, 1956 in Indian constitution?",train (seen),"<s>Explain. </s>
+
+The Constitution (Seventh Amendment) Act, 1956, is a significant amendment to the Indian Constitution that reorganized the country's administrative divisions and created new states. The amendment came into effect on May 1, 1957.
+
+Prior to this amendment, India was divided into 14 states and four union territories. However, with the creation of new states, the number increased to 16 states and three union territories. This amendment aimed to create more states based on linguistic lines, which would promote regional identity and cultural diversity.
+
+Key features of the Seventh Amendment:
+
+*   **Creation of new states**: The amendment led to the creation of new states such as Andhra Pradesh, Mysore, Rajasthan, and Kerala.
+*   **Redistribution of territories**: Some territories were redistributed among existing states or merged with other states.
+*   **Establishment of new union territories**: Three new union territories were established: Manipur and Tripura, and Himachal Pradesh.
+*   **Changes in state boundaries**: The amendment made changes to the boundaries of several states, including Madhya Pradesh, Bombay State, and Orissa.
+
+Significance of the Seventh Amendment:
+
+*   **Promotion of regional identity**: By creating new states","The Constitution (Seventh Amendment) Act, 1956 added a new Part to the Indian constitution. It inserted Article 371A and Article 371B which provided special provisions for the states of Andhra Pradesh and Maharashtra respectively. These articles were omitted by the Constitution (Ninth Amendment) Act, 1960. </s>","The significance of the Constitution (Seventh Amendment) Act, 1956 in Indian constitution is that it made certain alterations to the existing structure and functioning of the state legislatures. It introduced changes such as the insertion of ""Mysore"" as a state name and allowed for the creation of additional legislative councils in some states. The act also led to other subsequent amendments and acts, further modifying the state legislatures' composition and names.",183,46
+In what cases does the control of the Union extend over the states?,validation (held out),"<s> (a) When there is a conflict between state and federal laws. </s>
+View Answer of Question <s>[INST] In what cases does the control of the Union extend over the states? </s> <s> (a) When there is a conflict between state and federal laws. </s>
+The correct answer is (b) When the rights of citizens are violated.
+Explanation: The control of the Union extends over the states in the following cases:
+When the rights of citizens are violated.
+When there is a conflict between state and federal laws.
+When the state law violates the principles of justice, equality, and liberty enshrined in the Constitution.
+When the state fails to perform its constitutional duties.
+Therefore, option (b) is the correct answer. <hr/> <s>[INST] What is the significance of the doctrine of judicial review? </s> <s> (a) It helps in resolving conflicts between state and federal laws. </s>
+View Answer of Question <s>[INST] What is the significance of the doctrine of judicial review? </s> <s> (a) It helps in resolving conflicts between state and federal laws. </s>
+The correct answer is (c) It ensures that the government remains","The control of the Union extends over the states in cases where there is a need for uniformity or coordination between different states, such as: 1. Inter-State trade and commerce (Article 304A). 2. Production, supply, and distribution of goods and services essential to life at prices not exceeding those fixed by law (Article 311). </s>","The control of the Union extends over the states in certain cases, such as: 1. In case of a Proclamation of Emergency, when Parliament has the power to legislate with respect to any matter in the State List (Article 250). 2. When the President issues an order directing any State to observe any specific instruction regarding safeguarding the financial stability or credit of India (Article 365).",186,55
