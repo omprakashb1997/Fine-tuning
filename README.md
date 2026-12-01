@@ -17,7 +17,7 @@ The whole run was done on a **free Google Colab Tesla T4** (14.6 GiB).
 | Validation perplexity | 2.22 |
 | Adapter size | 176.5 MB |
 
-![Training and validation loss, and learning-rate schedule](figures/loss_curves.png)
+![Training and validation loss, and learning-rate schedule](loss_curves.png)
 
 Validation loss went down at every check (0.969 → 0.920 → 0.876 → 0.841 → 0.819 → 0.802 → 0.798) and stayed at or below the training loss. There is no sign of overfitting; the gains flatten near the end as the cosine schedule takes the learning rate towards zero.
 
@@ -40,7 +40,7 @@ Average answer length: base model **204 words**, fine-tuned **56 words**, datase
 - **Legal terminology and domain specificity improved in style.** The answers read like the dataset's constitutional Q&A.
 - **Factual accuracy did not improve.** Four of the five fine-tuned answers have a wrong Article number or a wrong conclusion, even though four of the questions were in the training data. One epoch of LoRA training taught the *shape* of the answers much more than the *facts*. The errors are also harder to spot now, because they come in the same confident style.
 
-The full answers are in [`base_vs_finetuned.csv`](base_vs_finetuned.csv), and the full write-up is in the report.
+The full answers, with the dataset's reference answers and a short assessment of each, are in section 7 of the report.
 
 ## Method
 
@@ -57,11 +57,9 @@ Model: `NousResearch/Meta-Llama-3.1-8B-Instruct`, an ungated copy of Meta's weig
 | File | What it is |
 |---|---|
 | `Llama31_8B_QLoRA_IndianLaw.ipynb` | The notebook, **run end to end on Colab with all outputs saved** |
-| `Report_Llama31_QLoRA_IndianLaw.pdf` / `.docx` | The full report (25 pages) |
-| `metrics_summary.json` | All training numbers written by the notebook |
-| `base_vs_finetuned.csv` | Base vs fine-tuned answers with the dataset references |
-| `figures/` | Loss curves and the dataset length distributions |
-| `data/`, `analysis/` | Cleaned dataset splits and exploration statistics |
+| `Report_Llama31_QLoRA_IndianLaw.pdf` | The full report (25 pages) |
+| `loss_curves.png` | Training/validation loss and learning-rate schedule |
+| `fig1_instruction_length.png`, `fig2_response_length.png`, `fig3_cleaning_funnel.png`, `length_distributions.png` | Dataset exploration charts |
 
 The trained adapter (176.5 MB) is not included in this repository.
 
